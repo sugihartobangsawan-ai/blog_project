@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Database
+posts.db
+
+# PyCharm project settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
